@@ -207,3 +207,7 @@ Found a security problem? Please report it privately through [Security → Repor
 ## License
 
 [MIT](LICENSE)
+
+## Built with Claude Code
+
+design-inside is built by one developer working with [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, for planning, code, tests and docs. Commits made together with Claude credit it as a co-author.
